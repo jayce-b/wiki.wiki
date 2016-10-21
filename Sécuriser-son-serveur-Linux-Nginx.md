@@ -3,4 +3,4 @@
 `sudo apt-get install iptables`
 ## Créer son script
 `nano /etc/init.d/firewall`
-faites un copier coller de ce lien
+faites un copier coller de ce [lien](https://github.com/jayce-b/wiki/blob/master/firewall) dans votre fichier firewall via nano/vim/emacs
